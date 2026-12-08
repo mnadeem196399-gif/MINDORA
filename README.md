@@ -1,0 +1,2 @@
+# MINDORA
+AI Business Assistant
